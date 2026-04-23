@@ -1,0 +1,13 @@
+.vs/
+x64/
+*.exe
+*.ilk
+*.pdb
+*.idb
+*.obj
+*.log
+*.tlog
+*.recipe
+*.FileListAbsolute.txt
+*.lastbuildstate
+*.user
